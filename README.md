@@ -11,8 +11,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://dev.to/davidbirk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="davidbirk" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/rectectalk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="rectectalk" height="30" width="40" /></a>
+<a href="https://dev.to/@davidbirk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="@davidbirk" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@rectechtalk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@rectechtalk" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
