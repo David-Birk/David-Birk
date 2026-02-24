@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm David</h1>
-<h3 align="center">A passionate full-stack-develooper.</h3>
+<h3 align="center">A passionate full-stack-developer.</h3>
 
 - 🔭 I’m currently working on [Klip-slice](https://www.github.com/David-Birk/Klip-slice)
 
